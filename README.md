@@ -2,4 +2,4 @@
 
 
 The project is based on the “smooth” project files by Fursonek
-https://github.com/fursonek/smooth?fbclid=IwY2xjawWcoHNleHRuA2FlbQIxMABwZG9mBWJyaWQRMXFPZURlc2pxV0tNR21HVTBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfgP8Rah8n3e5ofhOhCduh15f8UM5tOem7MYIG69vF-QYxZS6yypZrhIBZD6U_aem_I_BsFOMvQtuEq-x4XE17Uw
+https://github.com/fursonek/smooth
